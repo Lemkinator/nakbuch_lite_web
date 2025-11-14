@@ -1,0 +1,80 @@
+{
+    "name": "NAKBuch Lite",
+    "short_name": "NAKBuch Lite",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Die neue nicht-offizielle Liederbuch-(Lite-)App der Neuapostolischen Kirche.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "screenshots": [
+        {
+            "src": "screenshots/screenshot1_narrow.png",
+            "sizes": "450x900",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "Nummer"
+        },
+        {
+            "src": "screenshots/screenshot2_narrow.png",
+            "sizes": "450x900",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "Liste'"
+        },
+        {
+            "src": "screenshots/screenshot3_narrow.png",
+            "sizes": "450x900",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "Daten"
+        },
+        {
+            "src": "screenshots/screenshot1_wide.png",
+            "sizes": "900x1600",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Nummer"
+        },
+        {
+            "src": "screenshots/screenshot2_wide.png",
+            "sizes": "900x1600",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Liste"
+        },
+        {
+            "src": "screenshots/screenshot3_wide.png",
+            "sizes": "900x1600",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Daten"
+        }
+
+    ],
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
